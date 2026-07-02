@@ -1,29 +1,42 @@
+@"
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
-.pytest_cache/
 .venv/
 venv/
-ENV/
 env/
 
-# Node/React
-node_modules/
-dist/
-.eslintcache
-*.log
-
-# Project-specific
-backend/.env
-frontend/.env
-uploads/
-*.csv
-*.xlsx
+# Environment
 .env
 
-# IDEs
+# Database
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite
+dist/
+
+# IDE
 .vscode/
 .idea/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Uploads
+backend/uploads/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+"@ | Set-Content .gitignore
